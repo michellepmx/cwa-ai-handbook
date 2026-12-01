@@ -2,14 +2,14 @@ const $=s=>document.querySelector(s);
 const PAGES={zh:window.LESSONS,en:window.LESSONS_EN};
 const UI={
  zh:{skip:'跳到正文',brand:'AI 学习手册',print:'打印本章 ↗',toc:'目录',asideLabel:'贯穿整个课程的问题',asideQ:'AI 可以帮我做什么？<br>我又需要负责什么？',asideSmall:'会用，也会判断、会负责。',
-  f1:'更新于 2026.09.24 · 本站由课程负责人与 AI 合作完成，见“关于本站”。',f2:'以本校课堂要求为准。页面中的互动是教学示例，不会调用 AI 模型，也不会保存或提交学生答案。外部网站的内容不由学校审核。',
-  f3:'4D 框架与框架图来自 Rick Dakan、Joseph Feller 与 Anthropic 的 AI Fluency 课程材料（CC BY-NC-SA 4.0），本站为适龄改写；基础部分参考 Day of AI（CC BY-NC-SA 4.0）。本站不代表上述机构对 CWA 的认证或背书。原资料链接见各页。',
+  f1:'更新于 2026.11.30 · 本站由课程负责人与 AI 合作完成；专区页面由各页作者负责。见“关于本站”。',f2:'以本校课堂要求为准。页面中的互动是教学示例，不会调用 AI 模型，也不会保存或提交学生答案。外部网站的内容不由学校审核。',
+  f3:'4D 框架与框架图来自 Rick Dakan、Joseph Feller 与 Anthropic 的 AI Fluency 课程材料（CC BY-NC-SA 4.0），本站为适龄改写；基础部分参考 Day of AI（CC BY-NC-SA 4.0）。本站改编自上述材料的部分，按 CC BY-NC-SA 4.0 分享。本站不代表上述机构对 CWA 的认证或背书。原资料链接见各页。',
   goalLabel:'学会这件事',tipLabel:'阅读建议',tip:'先读例子，再看解释。<br>拿不准时，停下来想一想。',glossLink:'术语随手查 ↗',
   think:'想一想',right:'判断正确。',wrong:'再想一想。',sources:'继续阅读 · 资料来源',site:'CWA AI 学习手册',htmlLang:'zh-CN',switchTo:'English',switchLabel:'Switch to English',
   empty:'还有空白的地方。先补充给谁用、任务、依据和结果要求，再整理。',pAud:'给谁用：',pTask:'请完成：',pBound:'依据和边界：',pFmt:'结果要求：',pAsk:'如果缺少重要信息，请先问我。',pAttach:'［请在这里附上实际参考资料］'},
  en:{skip:'Skip to content',brand:'AI Handbook',print:'Print page ↗',toc:'Contents',asideLabel:'The question behind every page',asideQ:'What can AI help me do?<br>What am I responsible for?',asideSmall:'Use it well. Judge it well. Own the result.',
-  f1:'Updated 2026-09-24 · This site was made by the course lead together with AI — see “About”.',f2:'School and classroom requirements take precedence. Interactive parts are teaching examples: they do not call any AI model and do not save or submit answers. External websites are not reviewed by the school.',
-  f3:'The 4D framework and diagram come from the AI Fluency course materials by Rick Dakan, Joseph Feller and Anthropic (CC BY-NC-SA 4.0), adapted for school students; the basics draw on Day of AI (CC BY-NC-SA 4.0). This site does not imply endorsement of CWA by these organizations. Source links are on each page.',
+  f1:'Updated 2026-11-30 · This site was made by the course lead together with AI; zone pages are the responsibility of the authors named on each page — see “About”.',f2:'School and classroom requirements take precedence. Interactive parts are teaching examples: they do not call any AI model and do not save or submit answers. External websites are not reviewed by the school.',
+  f3:'The 4D framework and diagram come from the AI Fluency course materials by Rick Dakan, Joseph Feller and Anthropic (CC BY-NC-SA 4.0), adapted for school students; the basics draw on Day of AI (CC BY-NC-SA 4.0). The parts of this site adapted from these materials are shared under CC BY-NC-SA 4.0. This site does not imply endorsement of CWA by these organizations. Source links are on each page.',
   goalLabel:'Learning goal',tipLabel:'How to read',tip:'Read the example first, then the explanation.<br>Not sure? Stop and think.',glossLink:'Glossary ↗',
   think:'Think about it',right:'Correct. ',wrong:'Not quite. ',sources:'Further reading · Sources',site:'CWA AI Handbook',htmlLang:'en',switchTo:'中文',switchLabel:'切换到中文',
   empty:'Some fields are still empty. Fill in the audience, task, sources/limits and expected result first.',pAud:'Audience: ',pTask:'Task: ',pBound:'Sources and limits: ',pFmt:'Expected result: ',pAsk:'If important information is missing, ask me first.',pAttach:'[Attach the actual reference materials here]'}

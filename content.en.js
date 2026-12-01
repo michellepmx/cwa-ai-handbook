@@ -25,7 +25,8 @@
 <h2>Three reading paths</h2>
 <div class="step"><b>1</b><div><h3>Just getting started with AI</h3><p>Start with the four "AI Basics" pages: what AI is, how machines learn, how generative AI works, and AI's errors and impact. Each section ends with one or two multiple-choice questions so you can check your understanding.</p></div></div>
 <div class="step"><b>2</b><div><h3>About to use AI for homework or a project</h3><p>Read "The 4D Framework" first, then "School AI Policy" and "What Not to Share." These three pages will help you avoid the most common problems.</p></div></div>
-<div class="step"><b>3</b><div><h3>Want to go deeper</h3><p>Check out "Leaderboards & AI News," "AI & the Environment," and "Keep Learning," which list trustworthy courses and sources. If you hit an unfamiliar term, check the "Glossary."</p></div></div>
+<div class="step"><b>3</b><div><h3>Want to go deeper</h3><p>Check out "AI & Society," "Leaderboards & AI News," "AI & the Environment," and "Keep Learning": think about how AI affects the people around you, and find trustworthy courses and sources. If you hit an unfamiliar term, check the "Glossary."</p></div></div>
+<div class="step"><b>4</b><div><h3>Want to build something yourself</h3><p>Read "From Idea to Project": say clearly what you need, find existing resources, respect other people's work, change one thing at a time, and review when you're done. The "AI Vibe Coding" and "AI & Hardware" zones in the menu are written by our teachers and will be added over time.</p></div></div>
 <div class="example"><div class="example-label">How this handbook was made</div>
 <p>This site was built by the course lead working together with AI tools, and comes with its own AI use declaration, in "About." When you write your own AI use declaration, you can use it as a model.</p></div>
 <p class="small">This site does not call any AI model, and does not save or submit any choices you make on its pages. Content on external sites is not reviewed by the school, and some sites outside mainland China may not load off campus. All rules follow the school's officially published policy and your teachers' requirements.</p>`,
@@ -367,6 +368,123 @@ ${Q(0)}${Q(1)}`,
     sources: [FLUENCY]
   });
 
+  P.push({
+    id: "project", group: "Working with AI", label: "From Idea to Project", en: "FROM IDEA TO PROJECT",
+    title: "From an idea\nto something people can actually use.",
+    lead: "Want to use AI to build a small app, a web page, or a little device that moves? This page goes step by step: say clearly what you need, find what already exists, respect other people's work, change one thing at a time, and look back when you're done.",
+    goal: "Write down who a project is for and how you'll know it works; judge whether an existing resource is usable; read common open-source and CC licenses and give proper credit; change things one at a time; do a review.",
+    body: `
+<h2>1　Start from a real need</h2>
+<p>Many projects stall halfway. Usually it's not because the tech is too hard, but because nobody was clear about what they were making. Before you start, answer three questions:</p>
+<div class="step"><b>1</b><div><h3>Who is it for?</h3><p>The more specific, the better. “Students” is too broad; “new Grade 7 students who don't know the campus yet” is much clearer.</p></div></div>
+<div class="step"><b>2</b><div><h3>What problem does it solve for them?</h3><p>Say it in one sentence. For example: “New students often can't find their classrooms.”</p></div></div>
+<div class="step"><b>3</b><div><h3>How will you know it works?</h3><p>Write a standard you can check. Avoid words like “easy to use” or “nice-looking” that can't be checked. For example: “A new student types in a room name and sees how to get there within 10 seconds.”</p></div></div>
+<p>Then think about who does what: which steps can AI help with (a first draft of the code, organizing information), and which must you do yourself (checking that the room locations are right, deciding whether to publish)? That's what the <a href="#delegation">“Delegation”</a> page is about.</p>
+
+<h2>2　Look for what already exists</h2>
+<p>Someone has probably already built something similar to your idea and shared it publicly. Engineers call this <strong>“don't reinvent the wheel”</strong>: take a wheel someone else built, adapt it, and fit it to your own cart. It's much faster than starting from scratch, and less likely to go wrong.</p>
+<p>Places to look:</p>
+<ul class="checklist">
+<li>Code-hosting sites such as GitHub and Gitee: search for keywords and you'll find many public projects.</li>
+<li>Examples that come with your software or board: many tools have an “Examples” menu.</li>
+<li>Resources collected by your teachers.</li>
+</ul>
+<p>When you find a project that looks right, don't rush to use it. Ask five questions:</p>
+<ol class="checklist">
+<li><strong>Does it run?</strong> Follow its instructions and run it exactly as it is first.</li>
+<li><strong>Is anyone still maintaining it?</strong> Check when it was last updated. A project nobody has touched for years may no longer work with newer software.</li>
+<li><strong>Do the versions match?</strong> Does it need the same software and hardware that you have?</li>
+<li><strong>Does the license allow it?</strong> How does the author let you use it? More on this in the next section.</li>
+<li><strong>Is there documentation?</strong> Without instructions, problems are hard to track down.</li>
+</ol>
+<div class="example"><div class="example-label">Notice</div>
+<p>Judging whether an existing project is reliable uses the same skill as <a href="#discernment">judging whether an AI answer is reliable</a>: Is there evidence? Who made it? Is it out of date? Does it fit my situation?</p></div>
+
+<h2>3　Respect other people's work</h2>
+<h3>The most important rule first</h3>
+<p>Code, pictures, music, articles, videos, data — these are all other people's work. Under copyright law, <strong>the author owns the copyright as soon as the work is created</strong>. They don't have to register it or write “all rights reserved”.</p>
+<p>So: <strong>being online doesn't mean free to use; having no license certainly doesn't mean free to use.</strong> If a work doesn't state a license, by default nobody else may copy, change or publish it. To use it, either get the author's permission or choose a work whose license allows it.</p>
+<p>Quoting a short passage in your homework is fine as long as you cite it the way the school policy and your teacher require. But if you want to put someone's work into something you <strong>publish</strong> — a web page, an app, a poster — check the license first.</p>
+
+<h3>A license: the author's “instructions for use”</h3>
+<p>Many authors are happy to share, so they attach a <strong>license</strong> to their work that says how others may use it and what conditions apply. On GitHub, the license is usually in a file called LICENSE, and its name also appears in the “About” box on the right of the project page.</p>
+
+<h3>The two most common kinds of open-source license for code</h3>
+<div class="tablewrap"><table>
+<tr><th></th><th>Permissive (e.g. MIT)</th><th>“Pass it on” / copyleft (e.g. GPL)</th></tr>
+<tr><td>Can I use it?</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Can I change it?</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Can I put it in something I publish?</td><td>Yes, even in a paid product</td><td>Yes, even in a paid product</td></tr>
+<tr><td>Conditions</td><td>Keep the original copyright notice and the license text</td><td>Keep the copyright notice and license text; say what you changed; <strong>when you publish, release your source code too, under the same GPL license</strong></td></tr>
+<tr><td>Remember it as</td><td>“Go ahead — just credit me.”</td><td>“Go ahead — but what you make must be as open as I am.”</td></tr>
+</table></div>
+<p class="small">Apache 2.0 and BSD are also permissive licenses, with conditions slightly different from MIT. Whatever the license, read the license text before you use the work.</p>
+<p>Three examples:</p>
+<div class="case"><div class="case-tag">MIT</div><div><h3>Your group's web page uses some MIT-licensed code</h3><p>You can use it and change it. What to do: keep the original copyright notice and the MIT license text in your code (usually by including its LICENSE file), and say in your project's documentation whose project you used.</p><p class="small">See: <a href="https://choosealicense.com/licenses/mit/" target="_blank" rel="noopener noreferrer">choosealicense.com · MIT ↗</a></p></div></div><div class="case"><div class="case-tag">GPL</div><div><h3>You changed a GPL-licensed program and plan to publish it</h3><p>That's allowed too, but there's more to do: keep the copyright notice and license text, say what you changed, and release the source code of the whole project under the GPL as well. If you don't want to release your source code, pick a project with a permissive license instead. If you only use it on your own computer and don't share it, releasing source code doesn't come up.</p><p class="small">See: <a href="https://choosealicense.com/licenses/gpl-3.0/" target="_blank" rel="noopener noreferrer">choosealicense.com · GPL-3.0 ↗</a></p></div></div><div class="case"><div class="case-tag">No license</div><div><h3>You found a great project, but it has no license file at all</h3><p>By default you can't use it in something you're going to publish. You can leave the author a message and ask, or choose a project that states a license.</p><p class="small">See: <a href="https://choosealicense.com/no-permission/" target="_blank" rel="noopener noreferrer">choosealicense.com · No license ↗</a></p></div></div>
+
+<h3>Pictures, music and writing: Creative Commons (CC) licenses</h3>
+<p>Pictures, music, videos and articles often use Creative Commons licenses, or CC for short. They work like building blocks. Understand these four blocks and you're set:</p>
+<div class="tablewrap"><table>
+<tr><th>Block</th><th>Meaning</th><th>What you must do</th></tr>
+<tr><td>BY Attribution</td><td>Credit the creator</td><td>Give the creator, source and license when you use it. All six CC licenses below include this block.</td></tr>
+<tr><td>NC NonCommercial</td><td>No making money from it</td><td>Don't sell it or use it in commercial ads.</td></tr>
+<tr><td>SA ShareAlike</td><td>Share adaptations the same way</td><td>Anything you adapt from it must be released under the same license.</td></tr>
+<tr><td>ND NoDerivatives</td><td>No changes</td><td>Use it only as it is — no cutting, remixing or adapting.</td></tr>
+</table></div>
+<p>Combined, they make six licenses: CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA, CC BY-ND and CC BY-NC-ND. For example, CC BY-NC means: give credit, and don't use it to make money.</p>
+<p>There's also a special one, <strong>CC0</strong>: the creator has given up all rights and dedicated the work to the public. You can use it almost however you like, even commercially — but don't suggest that the creator supports or endorses your work.</p>
+<div class="example"><div class="example-label">This website as an example</div>
+<p>The framework diagram on this site's “4D Framework” page comes from the AI Fluency course materials, released under CC BY-NC-SA 4.0. So we: credit the original authors (BY); keep the site free and non-commercial (NC); and share the parts of this site adapted from those materials under CC BY-NC-SA 4.0 too (SA). The small line under the diagram is the credit.</p></div>
+
+<h3>How to give credit</h3>
+<p>Creative Commons recommends that a credit includes four things, which you can remember as <strong>TASL</strong>: Title, Author, Source (ideally with a link) and License. If you changed the work, also say so.</p>
+<div class="compare"><div><p><strong>Chinese example</strong></p><p>图片《雨后的白鹭》，作者：张三，来源：某某摄影网站（附链接），许可：CC BY 4.0。本作品经过裁剪。</p></div><div><p><strong>English example</strong></p><p>“Egret After the Rain” by Zhang San, from Example Photo Site (link), licensed under CC BY 4.0. Cropped from the original.</p></div></div>
+<p class="small">The work and author in the example are made up. For citations in schoolwork, follow the <a href="#policy">“School AI Policy”</a> and your teacher's requirements.</p>
+
+<h3>Who owns what AI makes?</h3>
+<p>If you generate a picture with AI, who owns the copyright? Lawyers are still debating this. Here is a well-known case from China.</p>
+<div class="case"><div class="case-tag">Case</div><div><h3>A court ruled that an AI-generated picture was a work</h3><p>In 2023, the Beijing Internet Court heard a case. The plaintiff used Stable Diffusion, an AI image model, to generate a picture of a person, typing prompts and setting parameters, then adding more prompts and adjusting the parameters again and again. Later, the defendant posted the picture on their own account as an illustration for an article. The plaintiff argued that this violated the plaintiff's rights of attribution and of online communication, and sued.</p><p><strong>Result:</strong> the court ruled that the picture was a work and that the plaintiff was its author. The defendant had to apologize, clear the effects, and pay 500 yuan in damages. Neither side appealed, so the judgment took effect.</p><p class="small">Source: <a href="https://xinwen.bjd.com.cn/channels/5b165687a010550e5ddc0e6a/contentShare/5b16573ae4b02a9fe2d558f9/AP658276afe4b0a9019c77dba8.html" target="_blank" rel="noopener noreferrer">Beijing Daily app, 2023-12-20 (Chinese) ↗</a></p></div></div>
+<p>Note that the court also stressed that whether an AI-generated picture shows the author's personal expression <strong>has to be judged case by case</strong>. In other words, not every AI image counts as a work, and generating one in a single click doesn't automatically mean it's protected.</p>
+<p>Two things for you: if you use AI-generated content, declare it honestly (see <a href="#diligence">“Diligence”</a>); and don't just grab someone else's AI-made work either — check first.</p>
+
+<h3>The other way round: choose a license for your own work</h3>
+<p>What you make can become someone else's “wheel”. Put a license in your project's documentation — for example MIT for code and CC BY 4.0 for text and images — and people will know how they may use your work. Whether and how to share is up to you and your group; for school projects, ask your teacher first.</p>
+<div class="example"><div class="example-label">Think about it</div>
+<p>You found a great bird photo online and want to put it on a web page your group will show publicly. What do you need to check before you use it?</p></div>
+${Q(0)}
+${Q(1)}
+
+<h2>4　Change one thing at a time</h2>
+<p>When you get an existing project, first <strong>run it exactly as it is</strong>, then start changing it. This matters: if it doesn't run as it is, then when something breaks later you won't know whether it was broken already or you broke it.</p>
+<p>When you make changes, remember three things:</p>
+<ol class="checklist">
+<li>Change one thing at a time, and run it straight away to see what happens.</li>
+<li>Before changing anything, save a copy of the version that works. If you break it, you can go back.</li>
+<li>When you're stuck, write your thinking down: <strong>“I think the problem is X → I changed Y → the result was Z.”</strong></li>
+</ol>
+<p>This is the same as <strong>controlling variables</strong> in a science experiment: change only one condition at a time, so you know which condition caused the change in the result. If you change three things at once, you can't tell which one made it better or worse.</p>
+<p>The same goes for asking AI to change your code: ask it to change one thing at a time and to say exactly what it changed. Anything extra it changed “while it was at it” needs extra checking (see <a href="#discernment">“Discernment”</a>).</p>
+${Q(2)}
+
+<h2>5　Review: look back when you're done</h2>
+<p>When your project is finished, or reaches a stage, spend a few minutes reviewing it. A review isn't a summary that praises yourself; it's about finding what you can do better next time. You can use these questions (the right column is a made-up example):</p>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Example</th></tr>
+<tr><td>What was the goal? Did we reach it?</td><td>The goal was for new students to find their way to a room within 10 seconds. We tested it with 5 students; 4 managed it.</td></tr>
+<tr><td>Where did reality differ from what we expected?</td><td>We expected people to type room names, but many typed teachers' names instead.</td></tr>
+<tr><td>Where did AI help, and where did it get things wrong?</td><td>AI helped us build the page quickly, but it made up a room number that doesn't exist; we removed it when checking.</td></tr>
+<tr><td>What will we do next time?</td><td>Ask a few students to try it first, then decide on features; check room information against the school floor plan.</td></tr>
+</table></div>
+<p>Write your review down so you can use it next time. A good review is also great material for your project's documentation.</p>
+<p class="small">External sources on this page were checked on 30 November 2026.</p>`,
+    quizzes: [
+      q("You found a great project on GitHub, but it has no license file. You want to use it in something your group will publish. What should you do?", ["Anything posted publicly online is free for anyone to use", "Get the author's permission first, or use a project with a stated license", "Rewrite the code so it looks different, then use it directly"], 1, "The author owns the copyright as soon as the work is created. Without a stated license, others may not copy, change or publish it — and rewriting someone's code doesn't get around that."),
+      q("A photo is licensed CC BY-NC. Which use follows the license?", ["Printing it on a poster you'll sell, with the creator's name", "Using it on a free school web page, with proper credit", "Using it on a free web page without naming the creator"], 1, "BY means you must give credit; NC means no commercial use. You have to meet both conditions."),
+      q("You changed three things in your program at once, and now it finally runs. What's the biggest problem?", ["Changing so much at once took too long", "You can't tell which change worked, so it's hard to change later", "If it runs, all three changes must be right"], 1, "Changing one thing at a time tells you where a change in the result came from. With three changes at once, even if it runs, some of them may be wrong or unnecessary.")
+    ],
+    sources: [S("choosealicense.com · Common open-source licenses", "https://choosealicense.com/licenses/"), S("Creative Commons · About the six CC licenses", "https://creativecommons.org/share-your-work/cclicenses/"), S("Creative Commons · Best practices for attribution (TASL)", "https://wiki.creativecommons.org/wiki/Best_practices_for_attribution"), S("Beijing Daily · AI image copyright case (2023-12-20, Chinese)", "https://xinwen.bjd.com.cn/channels/5b165687a010550e5ddc0e6a/contentShare/5b16573ae4b02a9fe2d558f9/AP658276afe4b0a9019c77dba8.html")]
+  });
+
   /* ======================= Rules & Responsibility ======================= */
   P.push({
     id: 'policy', group: 'Rules & Responsibility', label: 'School AI Policy', en: 'SCHOOL AI POLICY · STUDENT SECTIONS',
@@ -460,6 +578,93 @@ ${Q(0)}`,
 ${Q(0)}`,
     quizzes: QZ.eco,
     sources: [S('BirdNET', 'https://birdnet.cornell.edu/'), S('China Bird Report Center', 'https://www.birdreport.cn/'), S('eBird', 'https://ebird.org/'), S('iNaturalist', 'https://www.inaturalist.org/'), S('Wildlife Insights', 'https://www.wildlifeinsights.org/'), S('IEA · Energy and AI (2025)', 'https://www.iea.org/reports/energy-and-ai/executive-summary')]
+  });
+
+  P.push({
+    id: "society", group: "Review & Explore", label: "AI & Society", en: "AI & SOCIETY",
+    title: "AI affects more than its users —\nit affects how people get along.",
+    lead: "Once many people use an AI product, its effects reach well beyond the person using it. This page practices one habit: before you use AI or build something with it, think about who it will affect.",
+    goal: "Draw an impact map for an AI product; explain how chatting with AI might affect relationships; know what the digital divide is; tell whether a claim about AI's future is a fact or a prediction.",
+    body: `
+<h2>1　Draw an impact map</h2>
+<p>When we ask “Is this AI any good?”, we're thinking about <strong>the person using it</strong>. But an AI product often affects many people who aren't using it at all.</p>
+<p>An example: a school wants to put an AI camera at the classroom door. When students walk in, it recognizes who they are and takes attendance for the teacher. Sounds convenient. Let's think about who it affects:</p>
+<div class="tablewrap"><table>
+<tr><th>Who</th><th>Possible effects</th></tr>
+<tr><td>Teachers</td><td>No more calling names one by one — a few minutes saved every lesson.</td></tr>
+<tr><td>Students</td><td>Filmed and recognized every day; their face data is recorded.</td></tr>
+<tr><td>Students who are misrecognized</td><td>Marked absent even though they were there, and they have to spend time explaining. Masks, a new haircut or poor lighting make mistakes more likely.</td></tr>
+<tr><td>Parents</td><td>Want to know where their children's photos are stored, for how long, and who can see them.</td></tr>
+<tr><td>The company that makes it</td><td>Now holds a large amount of students' face data and is responsible for keeping it safe.</td></tr>
+<tr><td>The school</td><td>Has to deal with it when the device makes mistakes or data leaks.</td></tr>
+</table></div>
+<p>Now split the effects into two kinds:</p>
+<div class="compare"><div><p><strong>Effects you see straight away</strong></p><p>Attendance is faster; someone is misrecognized and marked absent.</p></div><div><p><strong>Effects that show up later</strong></p><p>People get used to being filmed every day; more and more photos pile up, so a leak would do more harm; if attendance records are used to grade behaviour, each mistake costs more.</p></div></div>
+<p>The point of an impact map isn't to say “this mustn't be built”. It's to think problems through before you build: which ones you can solve in advance (for example, the teacher takes attendance when the camera can't recognize someone, and photos are kept for one week only), and which costs are too high, so another approach would be better.</p>
+<div class="example"><div class="example-label">Think about it</div>
+<p>Pick an AI app you know — a homework photo-search app, a short-video feed, a smart speaker. Use the table above: besides the people using it, who else is affected? Which effects only show up after a while?</p></div>
+${Q(0)}
+
+<h2>2　AI and friendship</h2>
+<p>Many people now chat with AI — not just to ask questions, but to talk about their feelings. AI seems to have lots of “advantages”: it's always there, it never gets tired of you, and it won't tell anyone your business. So can it replace a friend?</p>
+<p>In 2025, the company OpenAI and the Media Lab at the Massachusetts Institute of Technology (MIT) studied this together. They found that people who spent more time chatting with ChatGPT each day tended to <strong>feel lonelier</strong>, to be <strong>more emotionally dependent</strong> on it, and to <strong>spend less time</strong> with other people.</p>
+<p>Does that mean “chatting with AI makes people lonely”? We can't conclude that. Remember correlation and causation from the <a href="#limits">“AI's Errors and Impacts”</a> page? Two things happening together doesn't mean one caused the other. It could also be that people who were already lonely turn to AI more often. The researchers themselves warned against concluding that more use necessarily causes harm; the study didn't compare with people who don't use chatbots; and when it was reported, it hadn't yet been peer reviewed (checked by other experts).</p>
+<p>So a safer conclusion is: <strong>AI can be a practice partner, but it can't replace the people around you.</strong> Some practical advice:</p>
+<ul class="checklist">
+<li>You can use AI to practice speaking a language, sort out your thoughts, or rehearse a conversation that's hard to start.</li>
+<li>When you're really upset or in trouble, go to people you trust: family, friends, teachers, the school counselor. AI doesn't know your real situation and can't help you in real life.</li>
+<li>Don't tell AI private things about yourself or others: your chats are sent to the company's servers. The school policy also doesn't allow entering classmates', teachers' or parents' names, photos, chat records and the like into AI.</li>
+<li>Notice how you feel: if you find that whenever something's on your mind you only want to talk to AI and not to people, it's time to pause.</li>
+</ul>
+${Q(1)}
+
+<h2>3　Who can use it, and who can't</h2>
+<p>When a new technology appears, some people usually get it first while others can't. Those who have it learn faster and get things done more easily, so the gap keeps growing. This gap between people who can use digital technology and people who can't is called the <strong>digital divide</strong>.</p>
+<p>Figures from the International Telecommunication Union (the UN agency for information and communication technology) for 2025 show that 74% of the world's people use the internet. In other words, <strong>more than a quarter of people are still offline</strong>. And it varies a lot by place:</p>
+<div class="tablewrap"><table>
+<tr><th>Where</th><th>Share of people using the internet</th></tr>
+<tr><td>High-income countries</td><td>94%</td></tr>
+<tr><td>Low-income countries</td><td>23%</td></tr>
+<tr><td>Cities</td><td>85%</td></tr>
+<tr><td>Countryside</td><td>58%</td></tr>
+</table></div>
+<p>Without the internet, using AI is out of the question. And even with internet access, there are other barriers:</p>
+<ul class="checklist">
+<li><strong>Devices:</strong> some AI features need a fairly new phone or computer.</li>
+<li><strong>Cost:</strong> the better versions often need a paid subscription.</li>
+<li><strong>Language:</strong> AI tends to be better at widely spoken languages; ask in a dialect or a less widely used language and it may not understand or answer well.</li>
+<li><strong>Physical needs:</strong> people who can't see the screen well or find typing hard need features like read-aloud and voice input.</li>
+<li><strong>Know-how:</strong> with the same tool, some people know how to ask and how to check the results, and some don't.</li>
+</ul>
+<p>The digital divide isn't far away: around you there are grandparents who find smartphones hard to use, older people who only speak a local dialect, and families who can't afford new devices. So <strong>when you build something with AI, ask: “Who won't be able to use this?”</strong> Can the text be made bigger? Can it be used by voice? Does it work without paying?</p>
+<div class="example"><div class="example-label">Think about it</div>
+<p>If the school only sent announcements through an AI mini-app, who might miss them? How could that be fixed?</p></div>
+${Q(2)}
+
+<h2>4　AI and national development</h2>
+<p>Why do countries take AI so seriously? Because AI is becoming “infrastructure” for many industries, like electricity and the internet. In August 2025, China's State Council issued its Opinions on Deeply Implementing the “AI+” Action. It set goals: by 2027, more than 70% adoption of new-generation intelligent devices and AI agents; by 2030, more than 90%; and by 2035, China fully entering a new stage of an intelligent economy and intelligent society. (An AI agent is an AI that can complete several steps in a row — see the <a href="#limits">“AI's Errors and Impacts”</a> page.)</p>
+<p>Why should a country master key AI technologies itself? One way to understand it:</p>
+<ul class="checklist">
+<li><strong>Not being cut off:</strong> if the most important chips and models can only be bought from others, a lot of work stops as soon as the supply stops.</li>
+<li><strong>Safer data:</strong> much data concerns personal privacy, or even national security, and is safer where you can look after it yourself.</li>
+<li><strong>Better fit for local needs:</strong> AI developed at home is often better at handling Chinese, Chinese law and local conditions.</li>
+</ul>
+<p>At the same time, progress in AI depends on exchange around the world. Many important AI technologies were published openly and shared as open source by researchers in many countries. The same document also calls for making AI technology open and accessible through open source, and for stronger international cooperation. Mastering key technologies yourself and staying open to the world don't contradict each other.</p>
+
+<h2>5　How to think about AI's future</h2>
+<p>There are new claims about AI every day: “AI will replace this job next year”, “this model has surpassed humans”… When you hear one, first put it in one of three boxes:</p>
+<div class="step"><b>1</b><div><h3>Already happened</h3><p>You can find reliable reports, data or products. For example: an AI tool has been released and many people are using it.</p></div></div>
+<div class="step"><b>2</b><div><h3>Being tested</h3><p>Companies or researchers are trying it out, but it isn't in wide use yet.</p></div></div>
+<div class="step"><b>3</b><div><h3>Someone's prediction</h3><p>It hasn't happened yet; it's one person's or one organization's judgement. Predictions can be right or wrong.</p></div></div>
+<p>For predictions, ask two more questions: <strong>Who said it? What is it based on?</strong> A company selling AI products may sound more optimistic; people worried about AI may make the risks sound bigger. For how to read news and leaderboards, see the <a href="#arena">“Leaderboards & AI News”</a> page.</p>
+<p>One last thing that's easy to overlook: <strong>not everything needs AI.</strong> Every generation uses electricity (see the <a href="#eco">“AI & the Environment”</a> page). If you can work it out or look it up yourself, you don't always need to ask AI. Using it in moderation is also part of being responsible.</p>
+<p class="small">External sources on this page were checked on 30 November 2026.</p>`,
+    quizzes: [
+      q("A school wants an AI camera to take attendance. When drawing an impact map, which group is most easily overlooked?", ["Teachers who save time on attendance every lesson", "Students marked absent after being misrecognized in poor light or masks", "Other schools that may want to buy the same device"], 1, "Users are the easiest to think of. Students the system gets wrong aren't “users”, yet they bear the consequences. An impact map is how you find people like them."),
+      q("A study found that people who chat with AI longer each day tend to feel lonelier. What's the most accurate reading?", ["Chatting with AI makes people lonely", "They happen together; lonely people may simply turn to AI more", "Using AI less will make loneliness go away"], 1, "Happening together is correlation; it doesn't show which caused which. The researchers also warned against concluding that more use is necessarily harmful."),
+      q("Your group built an AI Q&A page where you can only type questions. Checking “who won't be able to use this?”, what should you add most?", ["A nicer set of colours and icons", "Voice input, read-aloud, and adjustable text size", "A newer, more expensive large model"], 1, "People who can't see the screen well or find typing hard need voice and large text to use it. Better looks or a stronger model don't fix “can't use it”.")
+    ],
+    sources: [S("OpenAI × MIT Media Lab study, reported 2025", "https://www.media.mit.edu/articles/openai-study-finds-links-between-chatgpt-use-and-loneliness/"), S("ITU · Facts and Figures 2025: Internet use", "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use/"), S("China State Council · Opinions on the “AI+” Action (2025, Chinese)", "https://www.gov.cn/zhengce/content/202508/content_7037861.htm")]
   });
 
   const LEARN = [
@@ -600,6 +805,7 @@ ${Q(0)}`,
 <tr><th>Author</th><td>Michelle (CWA AI Course Lead)</td></tr>
 <tr><th>AI tools used</th><td>Claude (Anthropic, used in Claude Code); GPT-5.6 (OpenAI)</td></tr>
 <tr><th>Where AI was involved</th><td>Drafting page text, practice questions, and glossary definitions based on course materials and my instructions; writing the website code; finding and organizing links to external material; converting the original policy text into web page format.</td></tr>
+<tr><th>Update log</th><td>2026-11-30: Checked against China's Ministry of Education <em>AI Literacy Framework for Primary and Secondary School Students (2026 edition)</em> and added two pages, “From Idea to Project” and “AI &amp; Society” (drafted by Claude; I reviewed and edited them and checked the sources). Opened two zones, “AI Vibe Coding” and “AI &amp; Hardware”, whose pages are written by and the responsibility of the authors named on each page (author and AI use are shown at the bottom of each page). Stated that the parts of this site adapted from CC BY-NC-SA 4.0 materials are shared under the same license.</td></tr>
 <tr><th>What I did independently</th><td>Independently designed the AI course and its structure; decided the site's purpose, audience, and structure; provided the course materials, school policy, and teaching requirements; reviewed every page and requested revisions (for example, asking that content specific to one class be removed, replaced with examples that apply to the whole school, and that the policy excerpts be turned into a page of the original text); decided which cases and resources to include and which to leave out; made the final decision to publish.</td></tr>
 </table>
 <div class="example"><div class="example-label">Things to check against when writing your own declaration</div>
